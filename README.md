@@ -57,15 +57,15 @@ A curated list of the latest advancements, papers, tools, and datasets for **Mul
 
 ## 3. DocVQA Datasets
 
-### Single Doc, Single Page
+### Single Doc, Single Page: Focused on extracting information from a single image/page.
 
 * [Content to be added]
 
-### Single Doc, Multi Page
+### Single Doc, Multi Page: Expanding the context to entire documents (e.g., a 20-page PDF). This is often referred to as "Closed-Domain" because the answer is guaranteed to be within that specific document pool.
 
 * [Content to be added]
 
-### Multi Doc, Multi Page
+### Multi Doc, Multi Page: The current frontier, where the system must navigate a vast pool of unrelated documents to find and synthesize information.
 
 * **M3DocRAG**: Multi-modal Retrieval is What You Need for Multi-page Multi-document Understanding
   * A benchmark for evaluating open-domain DocVQA over 3,000+ PDF documents with 40,000+ pages.
